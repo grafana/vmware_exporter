@@ -1,6 +1,6 @@
 module github.com/grafana/vmware_exporter
 
-go 1.24.0
+go 1.26.0
 
 toolchain go1.27.5
 
@@ -9,7 +9,7 @@ require (
 	github.com/prometheus/common v0.62.0
 	github.com/prometheus/exporter-toolkit v0.14.0
 	github.com/vmware/govmomi v0.36.1
-	golang.org/x/sync v0.18.0
+	golang.org/x/sync v0.25.0
 )
 
 require (
